@@ -1,0 +1,1124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #E9ECFF;
+    padding: 0px;
+    margin: 0px;
+    min-height: 80px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+header img {
+    height: 40px;
+    z-index: 100;
+}
+
+/* Checkbox toggle */
+.menu-toggle {
+    display: none;
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    background: none;
+    border: none;
+    cursor: pointer;
+    z-index: 101;
+    gap: 6px;
+    padding: 0;
+}
+
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background-color: #000;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+/* Styles when checkbox is checked */
+.menu-toggle:checked ~ .hamburger span:nth-child(1) {
+    transform: rotate(45deg) translate(10px, 10px);
+}
+
+.menu-toggle:checked ~ .hamburger span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle:checked ~ .hamburger span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -7px);
+}
+
+.desktop-nav {
+    display: flex;
+}
+
+header nav.desktop-nav ul {
+    position: relative;
+    margin: 0px;
+    padding: 0px;
+    top: 0;
+    transform: none;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    list-style-type: none;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+header nav.desktop-nav ul li a {
+    text-decoration: none;
+    color: #000000;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+header nav.desktop-nav ul li a:hover {
+    color: #4a58d1;
+}
+
+header nav.desktop-nav button {
+    background-color: #808DFD;
+    color: #000000;
+    padding: 15px;
+    padding-left: 20px;
+    padding-right: 20px;
+    cursor: pointer;
+    font-weight: normal;
+    border-radius: 4px;
+    text-decoration: none;
+    border: none;
+}
+
+header nav.desktop-nav button:hover {
+    background-color: #4a58d1;
+}
+
+header nav.desktop-nav button a {
+    text-decoration: none;
+    color: #000000;
+    font-size: 18px;
+}
+
+.mobile-menu {
+    display: block;
+    position: fixed;
+    top: 80px;
+    right: -100%;
+    width: 80%;
+    max-width: 300px;
+    height: calc(100vh - 80px);
+    background-color: #E9ECFF;
+    transition: right 0.3s ease;
+    z-index: 99;
+    padding-top: 20px;
+}
+
+/* Show menu when checkbox is checked */
+.menu-toggle:checked ~ .mobile-menu {
+    right: 0;
+}
+
+/* Close menu when link is clicked */
+.mobile-menu ul li a {
+    text-decoration: none;
+    color: #000000;
+    font-size: 18px;
+    font-weight: normal;
+    display: block;
+}
+
+.mobile-menu ul li {
+    padding: 15px 20px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.mobile-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.mobile-menu ul li a:hover {
+    color: #4a58d1;
+}
+
+.mobile-menu ul li button {
+    width: 100%;
+    background-color: #808DFD;
+    color: #000000;
+    padding: 15px 20px;
+    border: none;
+    cursor: pointer;
+    font-weight: normal;
+    border-radius: 4px;
+    margin: 10px 0;
+}
+
+.mobile-menu ul li button:hover {
+    background-color: #4a58d1;
+}
+
+.mobile-menu ul li button a {
+    text-decoration: none;
+    color: #000000;
+    font-size: 18px;
+}
+
+section.hero div.header {
+    background-color: #FFFFFF;
+    width: 100%;
+    text-align: center;
+    font-weight: bold;
+    margin: 0px;
+    padding: 0px;
+    display: block;
+    text-transform: uppercase;
+}
+
+section.hero div.header h1 {
+    font-family: "Poppins", sans-serif;
+    font-size: 7.2vw;
+    font-weight: 900;
+    margin: 0;
+    padding: 0;
+    display: block;
+    width: 100%;
+}
+
+section.hero div.header h1 span {
+    color: #808DFD;
+}
+
+section.hero {
+    position: relative;
+    min-height: 1250px;
+}
+
+img[src="hero-image.svg"] {
+    width: 68%;
+    min-height: auto;
+    position: absolute;
+    top: calc(7.2vw + 30px);
+    left: 0;
+    padding: 0;
+    margin: 0;    
+}
+
+section.hero div.committed {
+    background-color: #E9ECFF;
+    width: 32%;
+    height: 580px;
+    position: absolute;
+    right: 0;
+    top: calc(7.2vw + 30px);
+    padding: 0;
+    margin: 0;
+}
+
+section.hero div.committed h1 {
+    font-family: "Poppins", sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    padding: 0;
+    position: absolute;
+    top: 0px;
+    margin: 0;
+    left: 10px;
+}
+
+section.hero div.committed p.one {
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    padding: 0;
+    position: absolute;
+    top: 320px;
+    margin: 0;
+    left: 10px;
+}
+
+section.hero div.committed p.two {
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    padding: 0;
+    position: absolute;
+    top: 470px;
+    margin: 0;
+    left: 40px;
+    text-transform: uppercase;
+}
+
+section.hero div.guided {
+    background-color: #E9ECFF;
+    width: 34%;
+    height: 580px;
+    position: absolute;
+    left: 0;
+    top: calc(7.2vw + 610px);
+}
+
+section.hero div.guided h1 {
+    font-family: "Poppins", sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    padding: 0;
+    position: absolute;
+    top: 0px;
+    margin: 0;
+    left: 10px;
+}
+
+section.hero div.guided p {
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    padding: 0;
+    position: absolute;
+    top: 320px;
+    margin: 0;
+    left: 10px;
+}
+
+section.hero div.dynamic {
+    background-color: #E9ECFF;
+    width: 34%;
+    height: 580px;
+    position: absolute;
+    left: 34%;
+    top: calc(7.2vw + 610px);
+}
+
+section.hero div.dynamic h1 {
+    font-family: "Poppins", sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    padding: 0;
+    position: absolute;
+    top: 0px;
+    margin: 0;
+    left: 10px;
+}
+
+section.hero div.dynamic p {
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    padding: 0;
+    position: absolute;
+    top: 310px;
+    margin: 0;
+    left: 10px;
+}
+
+img[src="chinases.svg"] {
+    width: 34%;
+    height: auto;
+    position: absolute;
+    top: calc(7.2vw + 610px);
+    left: 68%;
+    padding: 0;
+    margin: 0;    
+}
+
+section.join {
+    position: relative;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 0;
+}
+
+section.join div.join-header {
+    background-color: #FFFFFF;
+    width: 100%;
+    font-weight: bold;
+    margin: 0px;
+    padding: 0px;
+    display: block;
+    text-transform: uppercase;
+    min-height: 100px;
+}
+
+section.join div.join-header h1 {
+    font-family: "Poppins", sans-serif;
+    font-size: 7.2vw;
+    font-weight: 900;
+    margin: 0;
+    padding: 0;
+    display: block;
+    width: 100%;
+}
+
+section.join div.join-header h1 span {
+    color: #808DFD;
+}
+
+img[src="community.svg"] {
+    width: 68%;
+    height: auto;
+    position: absolute;
+    top: calc(7.2vw + 40px);
+    right: 0;
+    padding: 0;
+    margin: 0;
+}
+
+section.join div.join-content {
+    background-color: #E9ECFF;
+    width: 32%;
+    height: 730px;
+    position: absolute;
+    left: 0;
+    top: calc(7.2vw + 40px);
+    padding: 0;
+    margin: 0;
+}
+
+section.join div.join-content p.discover {
+    font-family: "Poppins", sans-serif;
+    font-size: 48px;
+    font-weight: 900;
+    padding: 0;
+    position: absolute;
+    top: 30px;
+    margin: 0;
+    left: 10px;
+}
+
+section.join div.join-content p.expert {
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    padding: 0;
+    position: absolute;
+    top: 240px;
+    margin: 0;
+    left: 10px;
+}
+section.join div.join-content p.expert span {
+    font-weight: 700;
+    font-size: 26px;
+    text-transform: uppercase;
+}
+
+section.join div.join-content p.results {
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    padding: 0;
+    position: absolute;
+    top: 390px;
+    margin: 0;
+    left: 10px;
+}
+
+section.join div.join-content p.results span {
+    font-weight: 700;
+    font-size: 26px;
+    text-transform: uppercase;
+}
+
+section.join div.join-content p.supportive {
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    padding: 0;
+    position: absolute;
+    top: 530px;
+    margin: 0;
+    left: 10px;
+}
+
+section.join div.join-content p.supportive span {
+    font-weight: 700;
+    font-size: 26px;
+    text-transform: uppercase;
+}
+
+section.join div.join-content p.view {
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    font-weight: 300;
+    padding: 0;
+    position: absolute;
+    top: 665px;
+    margin: 0;
+    left: 40px;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+section.join div.join-content p.discover, section.join div.join-content p.expert, section.join div.join-content p.results, section.join div.join-content p.supportive{
+  border-bottom: #000000 2px solid;
+  padding-bottom: 25px;
+  width: 100%;
+}
+
+section.footer-cta {
+    background-color: #808CFD;
+    width: 100%;
+    height: 500px;
+    position: relative;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap:30px
+}
+
+section.footer-cta h1 {
+    font-family: "Poppins", sans-serif;
+    font-size: 60px;
+    font-weight: 700;
+    margin: 0;
+    padding: 0;
+    color: #000000;
+    text-transform: uppercase;
+    order: 2;
+}
+
+section.footer-cta button {
+    background-color: #E9ECFF;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: 400;
+    border-radius: 4px;
+    border: none;
+    order: 3;
+}
+
+section.footer-cta button a {
+    text-decoration: none;
+    color: #000000;
+    font-size: 24px;
+    text-transform: uppercase;
+}
+
+section.footer-cta button:hover {
+    background-color: #C0C6FF;
+}
+
+section.footer-cta h2 {
+    font-family: "Poppins", sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    margin: 0;
+    padding: 0;
+    color: #000000;
+    text-transform: uppercase;
+    order: 1;
+}
+
+footer {
+  background-color: #E9ECFF;
+  width: 100%;
+  height: 700px;
+  position: relative;
+  margin: 0;
+  padding: 0;
+}
+
+img[src="logo-footer.svg"] {
+    width: 20%;
+    height: auto;
+    position: absolute;
+    top: 30px;
+    left: 10px;
+    padding: 0;
+    margin: 0;    
+}
+
+footer h1 {
+    font-family: "Poppins", sans-serif;
+    font-size: 60px;
+    font-weight: 700;
+    margin: 0;
+    padding: 0;
+    position: absolute;
+    top: 30px;
+    right: 10px;
+}
+
+footer div.contact {
+    position: absolute;
+    left: 10px;
+    top: 400px;
+}
+
+footer div.contact h2 {
+    font-family: "Poppins", sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    padding: 0;
+    text-transform: uppercase;
+}
+
+footer div.contact p {
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 2px 0;
+    padding: 0;
+}
+
+footer div.social {
+    position: absolute;
+    right: 10px;
+    top: 400px;
+}
+
+footer div.social h2 {
+    font-family: "Poppins", sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    padding: 0;
+    text-transform: uppercase;
+}
+
+footer div.social li {
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 2px 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+}
+
+footer div.openhours {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 400px;
+}
+
+footer div.openhours h2 {
+    font-family: "Poppins", sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    padding: 0;
+    text-transform: uppercase;
+}
+
+footer div.openhours li {
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 2px 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    width: 300px;
+}
+
+footer div.openhours {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 400px;
+}
+
+footer div.openhours h2 {
+    font-family: "Poppins", sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    padding: 0;
+    text-transform: uppercase;
+}
+
+footer div.openhours li {
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    margin: 2px 0;
+    padding: 0;
+    list-style: none;
+}
+/* Медиа запросы для адаптации */
+@media (max-width: 1024px) {
+    header nav.desktop-nav ul {
+        gap: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 0 15px;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .desktop-nav {
+        display: none;
+    }
+
+    .mobile-menu {
+        display: block;
+    }
+
+    /* Hero section */
+    section.hero {
+        position: relative;
+        top: 0;
+        min-height: auto;
+    }
+
+    section.hero div.header {
+        width: 100%;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    section.hero div.header h1 {
+        font-size: 5vw;
+        width: 100%;
+    }
+
+    img[src="hero-image.svg"] {
+        width: 100%;
+        position: relative;
+        top: 0;
+        left: 0;
+        padding: 20px;
+        box-sizing: border-box;
+        margin: 20px 0;
+    }
+
+    section.hero div.committed {
+        width: 100%;
+        height: auto;
+        position: relative;
+        top: 0;
+        right: 0;
+        padding: 20px;
+        box-sizing: border-box;
+        margin-bottom: 20px;
+    }
+
+    section.hero div.committed h1 {
+        font-size: 4vw;
+        position: relative;
+        top: 0;
+        left: 0;
+        margin-bottom: 20px;
+    }
+
+    section.hero div.committed p.one {
+        font-size: 16px;
+        position: relative;
+        top: 0;
+        left: 0;
+        margin-bottom: 20px;
+    }
+
+    section.hero div.committed p.two {
+        font-size: 16px;
+        position: relative;
+        top: 0;
+        left: 0;
+        margin: 0;
+    }
+
+    section.hero div.guided {
+        width: 100%;
+        height: auto;
+        position: relative;
+        top: 0;
+        left: 0;
+        padding: 20px;
+        box-sizing: border-box;
+        margin-bottom: 20px;
+    }
+
+    section.hero div.guided h1 {
+        font-size: 4vw;
+        position: relative;
+        top: 0;
+        left: 0;
+        margin-bottom: 20px;
+    }
+
+    section.hero div.guided p {
+        font-size: 16px;
+        position: relative;
+        top: 0;
+        left: 0;
+        margin: 0;
+    }
+
+    section.hero div.dynamic {
+        width: 100%;
+        height: auto;
+        position: relative;
+        top: 0;
+        left: 0;
+        padding: 20px;
+        box-sizing: border-box;
+        margin-bottom: 20px;
+    }
+
+    section.hero div.dynamic h1 {
+        font-size: 4vw;
+        position: relative;
+        top: 0;
+        left: 0;
+        margin-bottom: 20px;
+    }
+
+    section.hero div.dynamic p {
+        font-size: 16px;
+        position: relative;
+        top: 0;
+        left: 0;
+        margin: 0;
+    }
+
+    img[src="chinases.svg"] {
+        width: 100%;
+        height: auto;
+        position: relative;
+        top: 0;
+        left: 0;
+        padding: 20px;
+        box-sizing: border-box;
+        margin: 20px 0;
+    }
+
+    /* Join section */
+    section.join {
+        position: relative;
+        top: 0;
+        width: 100%;
+    }
+
+    section.join div.join-header {
+        width: 100%;
+        padding: 20px;
+        box-sizing: border-box;
+        min-height: auto;
+    }
+
+    section.join div.join-header h1 {
+        font-size: 5vw;
+        width: 100%;
+    }
+
+    img[src="community.svg"] {
+        width: 100%;
+        height: auto;
+        position: relative;
+        top: 0;
+        right: 0;
+        padding: 20px;
+        box-sizing: border-box;
+        margin: 20px 0;
+    }
+
+    section.join div.join-content {
+        width: 100%;
+        height: auto;
+        position: relative;
+        top: 0;
+        left: 0;
+        padding: 20px;
+        box-sizing: border-box;
+        margin-bottom: 20px;
+    }
+
+    section.join div.join-content p.discover {
+        font-size: 28px;
+        position: relative;
+        top: 0;
+        left: 0;
+        margin-bottom: 20px;
+    }
+
+    section.join div.join-content p.expert,
+    section.join div.join-content p.results,
+    section.join div.join-content p.supportive {
+        font-size: 16px;
+        position: relative;
+        top: 0;
+        left: 0;
+        margin-bottom: 20px;
+    }
+
+    section.join div.join-content p.view {
+        font-size: 16px;
+        position: relative;
+        top: 0;
+        left: 0;
+        margin: 0;
+    }
+
+    /* Footer CTA */
+    section.footer-cta {
+        position: relative;
+        top: 0;
+        height: auto;
+        padding: 40px 20px;
+        gap: 20px;
+    }
+
+    section.footer-cta h2 {
+        font-size: 18px;
+    }
+
+    section.footer-cta h1 {
+        font-size: 5vw;
+    }
+
+    section.footer-cta button {
+        padding: 12px 20px;
+    }
+
+    /* Footer */
+    footer {
+        position: relative;
+        height: auto;
+        padding: 20px;
+        display: block;
+    }
+
+    footer img {
+        position: static !important;
+        height: 35px;
+        margin-bottom: 20px;
+        width: auto;
+        display: block;
+        top: auto !important;
+        left: auto !important;
+    }
+
+    footer h1 {
+        font-size: 24px;
+        position: static !important;
+        display: block;
+        margin-bottom: 20px;
+        top: auto !important;
+        right: auto !important;
+    }
+
+    footer div.contact,
+    footer div.openhours,
+    footer div.social {
+        position: static !important;
+        margin-bottom: 20px;
+        display: block;
+        top: auto !important;
+        left: auto !important;
+    }
+}
+
+@media (max-width: 480px) {
+    header img {
+        height: 35px;
+    }
+
+    .hamburger span {
+        width: 22px;
+        height: 2.5px;
+    }
+
+    .mobile-menu {
+        width: 100%;
+        max-width: none;
+    }
+
+    /* Hero */
+    section.hero div.header h1 {
+        font-size: 6vw;
+    }
+
+    section.hero div.header h1 span {
+        display: block;
+    }
+
+    section.hero div.header {
+        padding: 15px;
+    }
+
+    img[src="hero-image.svg"] {
+        padding: 15px;
+        margin: 15px 0;
+    }
+
+    section.hero div.committed,
+    section.hero div.guided,
+    section.hero div.dynamic {
+        padding: 15px;
+        margin-bottom: 15px;
+    }
+
+    section.hero div.committed h1,
+    section.hero div.guided h1,
+    section.hero div.dynamic h1 {
+        font-size: 5vw;
+        margin-bottom: 15px;
+    }
+
+    section.hero div.committed p.one,
+    section.hero div.guided p,
+    section.hero div.dynamic p {
+        font-size: 14px;
+        margin-bottom: 15px;
+    }
+
+    section.hero div.committed p.two {
+        font-size: 14px;
+    }
+
+    img[src="chinases.svg"] {
+        padding: 15px;
+        margin: 15px 0;
+    }
+
+    /* Join */
+    section.join div.join-header {
+        padding: 15px;
+    }
+
+    section.join div.join-header h1 {
+        font-size: 6vw;
+    }
+
+    img[src="community.svg"] {
+        padding: 15px;
+        margin: 15px 0;
+    }
+
+    section.join div.join-content {
+        padding: 15px;
+        margin-bottom: 15px;
+    }
+
+    section.join div.join-content p.discover {
+        font-size: 24px;
+        margin-bottom: 15px;
+    }
+
+    section.join div.join-content p.expert,
+    section.join div.join-content p.results,
+    section.join div.join-content p.supportive {
+        font-size: 14px;
+        margin-bottom: 15px;
+    }
+
+    section.join div.join-content p.expert span,
+    section.join div.join-content p.results span,
+    section.join div.join-content p.supportive span {
+        font-size: 18px;
+    }
+
+    section.join div.join-content p.view {
+        font-size: 14px;
+    }
+
+    /* Footer CTA */
+    section.footer-cta {
+        padding: 30px 15px;
+    }
+
+    section.footer-cta h2 {
+        font-size: 16px;
+    }
+
+    section.footer-cta h1 {
+        font-size: 6vw;
+    }
+
+    section.footer-cta button {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+
+    /* Footer */
+    footer {
+        padding: 15px;
+        position: relative;
+        height: auto;
+        display: block;
+    }
+
+    footer img {
+        height: 35px;
+        position: static !important;
+        display: block;
+        margin-bottom: 20px;
+        width: auto;
+        top: auto !important;
+        left: auto !important;
+    }
+
+    footer h1 {
+        font-size: 20px;
+        position: static !important;
+        display: block;
+        margin-bottom: 20px;
+        top: auto !important;
+        right: auto !important;
+    }
+
+    footer div.contact,
+    footer div.openhours,
+    footer div.social {
+        position: static !important;
+        margin-bottom: 20px;
+        width: 100%;
+        display: block;
+        top: auto !important;
+        left: auto !important;
+    }
+
+    footer div.contact h2,
+    footer div.openhours h2,
+    footer div.social h2 {
+        font-size: 16px;
+    }
+
+    footer li {
+        font-size: 14px;
+    }
+
+    footer p {
+        font-size: 14px;
+    }
+}
